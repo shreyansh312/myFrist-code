@@ -1,2 +1,2 @@
-# myFrist-code
-This is my frist repository
+# MyFrist-code
+This is my first Git Repository

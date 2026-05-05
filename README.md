@@ -1,2 +1,2 @@
-# MyFrist-code
+# MyFirst-code
 This is my first Git Repository
